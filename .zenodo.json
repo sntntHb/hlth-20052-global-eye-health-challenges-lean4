@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20052: Grand Challenges in Global Eye Health and Vision Equity Governance",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20052: Grand Challenges in Global Eye Health (Ramke, Evans et al., Lancet Healthy Longev. 2022)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "global-eye-health",
+    "health-equity",
+    "healthy-longevity",
+    "hlth-20052"
+  ]
+}
